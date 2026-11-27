@@ -1,0 +1,1 @@
+{"command":"node scripts/check-spec-traceability.mjs","event":"PostFileSave","filePattern":".kiro/specs/**/*.md","name":"check-spec-traceability-on-save"}

@@ -1,0 +1,1 @@
+{"mcpServers":{"wayback":{"args":["mcp-server/wayback-mcp.js"],"autoApprove":["wayback_check","wayback_snapshots","wayback_timeline"],"command":"node","disabled":false}}}

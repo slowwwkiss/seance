@@ -1,0 +1,1 @@
+{"command":"node --test tests/*.test.mjs","event":"PostFileSave","filePattern":"tests/**/*.mjs","name":"run-tests-on-test-save"}

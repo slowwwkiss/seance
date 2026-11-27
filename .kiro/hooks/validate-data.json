@@ -1,0 +1,1 @@
+{"command":"node scripts/validate-data.mjs","event":"PostFileSave","filePattern":"data/**/*.json","name":"validate-data-on-save"}

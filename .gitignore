@@ -1,0 +1,3 @@
+# Local clutter only. NEVER ignore .kiro — the Kiroween rules require it committed.
+node_modules/
+.DS_Store

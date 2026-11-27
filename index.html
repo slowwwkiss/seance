@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Séance — Raise the Dead Web</title>
+<meta name="description" content="Every link dies. Séance summons dead pages back from the Wayback Machine: paste a dead URL and see its whole afterlife.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="candle" aria-hidden="true"><span class="flame"></span><span class="wick"></span></div>
+  <p class="eyebrow">Kiroween 2026 · Resurrection</p>
+  <h1>Séance</h1>
+  <p class="tagline">Every link dies. We bring it back.</p>
+  <p class="intro">Paste a dead URL and summon its spirit from the Wayback Machine —
+  every snapshot it ever left behind, its first and last breath, and the door back into the archive.</p>
+</header>
+
+<main>
+  <section class="summon" aria-label="Summon a dead page">
+    <form id="summon-form">
+      <label for="url-input">The name of the departed</label>
+      <div class="summon-row">
+        <input id="url-input" name="url" type="text" inputmode="url" autocomplete="off"
+               placeholder="geocities.com" spellcheck="false" required>
+        <button id="summon-btn" type="submit">Summon</button>
+      </div>
+      <p class="hint">Try a ghost: <button type="button" class="ghost-link" data-url="geocities.com">geocities.com</button> ·
+        <button type="button" class="ghost-link" data-url="vine.co">vine.co</button> ·
+        <button type="button" class="ghost-link" data-url="google.com/reader">google.com/reader</button></p>
+    </form>
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+  </section>
+
+  <section id="result" class="result" hidden aria-label="Seance result">
+    <div class="spirit-card">
+      <p class="spirit-label" id="spirit-label">The spirit speaks</p>
+      <h2 id="spirit-url"></h2>
+      <dl class="spirit-facts">
+        <div><dt>First seen alive</dt><dd id="fact-first">—</dd></div>
+        <div><dt>Last seen alive</dt><dd id="fact-last">—</dd></div>
+        <div><dt>Unique captures</dt><dd id="fact-count">—</dd></div>
+        <div><dt>Years in the archive</dt><dd id="fact-years">—</dd></div>
+      </dl>
+      <p class="spirit-verdict" id="spirit-verdict"></p>
+      <div class="spirit-actions">
+        <a id="visit-archive" class="btn" href="#" target="_blank" rel="noopener">Enter the archive</a>
+        <a id="visit-live" class="btn btn-ghost" href="#" target="_blank" rel="noopener">Knock on the live door</a>
+      </div>
+    </div>
+    <div class="timeline-block">
+      <h3>Its afterlife, year by year</h3>
+      <p class="timeline-note" id="timeline-note"></p>
+      <div id="timeline" class="timeline" role="img" aria-label="Snapshots per year"></div>
+    </div>
+  </section>
+
+  <section class="graveyard" aria-label="The graveyard">
+    <h2>The Graveyard</h2>
+    <p>Twelve beloved services, laid to rest. Choose one and summon what the archive kept of it.</p>
+    <div id="graveyard-grid" class="graveyard-grid"></div>
+  </section>
+
+  <section class="why" aria-label="Why this matters">
+    <h2>Why the dead web matters</h2>
+    <ul class="stats">
+      <li><strong>38%</strong> of webpages that existed in 2013 were gone a decade later.</li>
+      <li><strong>25%</strong> of all pages that existed between 2013 and 2023 are no longer accessible.</li>
+      <li><strong>54%</strong> of Wikipedia articles contain at least one reference link that points to a page that no longer exists.</li>
+      <li><strong>23%</strong> of news webpages contain at least one broken link.</li>
+    </ul>
+    <p class="source">Source: Pew Research Center, “When Online Content Disappears”, May 17, 2024 —
+    <a href="https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/" target="_blank" rel="noopener">pewresearch.org</a>.
+    The archive is the only afterlife the web has. Séance is the door.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>Séance resurrects the dead web with the public Wayback Machine APIs — no accounts, no keys, no tracking.
+  Built spec-first with AWS Kiro for Kiroween 2026. <a href="https://github.com/slowwwkiss/seance">Source on GitHub</a>.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
